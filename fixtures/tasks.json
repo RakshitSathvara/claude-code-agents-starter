@@ -1,0 +1,35 @@
+[
+  {
+    "id": "TASK-101",
+    "title": "Rotate an exposed staging credential",
+    "priority": "critical",
+    "impact": 5,
+    "effort": 1,
+    "dueDate": "2026-07-16"
+  },
+  {
+    "id": "TASK-102",
+    "title": "Add retry metrics to the payment worker",
+    "priority": "high",
+    "impact": 4,
+    "effort": 3,
+    "dueDate": "2026-07-20"
+  },
+  {
+    "id": "TASK-103",
+    "title": "Refresh the onboarding screenshots",
+    "priority": "low",
+    "impact": 2,
+    "effort": 2,
+    "dueDate": "2026-08-15"
+  },
+  {
+    "id": "TASK-104",
+    "title": "Investigate intermittent session timeouts",
+    "priority": "high",
+    "impact": 5,
+    "effort": 4,
+    "dueDate": "2026-07-14"
+  }
+]
+

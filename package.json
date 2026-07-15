@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-agent-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A runnable Claude Code agents and subagents teaching project.",
+  "scripts": {
+    "start": "node src/cli.js fixtures/tasks.json",
+    "demo": "node src/cli.js fixtures/tasks.json --limit 3",
+    "test": "node --test",
+    "check": "node --check src/triage.js && node --check src/cli.js && node --check scripts/validate-protected-files.mjs && node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

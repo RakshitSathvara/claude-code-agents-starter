@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+.DS_Store
+.claude/settings.local.json
+.claude/agent-memory-local/
+.env
+
